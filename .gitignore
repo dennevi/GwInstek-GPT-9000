@@ -1,0 +1,17 @@
+# Exclude script guide / narrative files
+guion.md
+guion*
+
+# Exclude media and heavy assets
+*.mp3
+*.mp4
+*.jpg
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Exclude configuration and credential files
+.env
+setup_github.py
